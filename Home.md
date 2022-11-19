@@ -1,1 +1,1 @@
-Welcome to the demoWsVista wiki!
+Welcome to the project wiki!

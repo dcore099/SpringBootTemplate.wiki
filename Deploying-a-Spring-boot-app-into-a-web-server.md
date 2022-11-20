@@ -40,3 +40,11 @@ As an extra note for deploying, when compiling with maven, we can also add the t
 ![imagen](https://user-images.githubusercontent.com/26608712/202913543-fabbe2ba-f7bb-443e-a6ec-5f879f43246a.png)
 
 
+***
+
+
+
+In case we get a forbidden error when accesing the application, make sure the "SpringBootServletInitializer" class is in the project, otherwise i'll show that error
+
+![imagen](https://user-images.githubusercontent.com/26608712/202916848-7ad75c93-540b-43cc-a9e7-09e788094e84.png)
+

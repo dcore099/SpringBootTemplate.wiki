@@ -10,3 +10,27 @@ Next will be the embeded Tomcat from Spring boot
 We can also add them manually into the pom.xml
 
 ![imagen](https://user-images.githubusercontent.com/26608712/202832801-c3dfcccb-1f6b-418f-a662-82c661c259b0.png)
+
+Build the project
+
+`$mvn clean package`
+
+In case it shows the web.xml error:
+
+![imagen](https://user-images.githubusercontent.com/26608712/202914230-f69e0031-bbd6-4388-8f61-8cf28208078e.png)
+
+We need to add the maven-war-plugin in the 3.0.0
+
+![imagen](https://user-images.githubusercontent.com/26608712/202914338-59cbc021-0b08-4ba9-83af-604b6a991ed1.png)
+
+
+
+***
+
+
+
+As an extra note for deploying, when compiling with maven, we can also add the target Java version on the spring-boot-maven-plugin so it matches with the java version the web server is using.
+
+![imagen](https://user-images.githubusercontent.com/26608712/202913543-fabbe2ba-f7bb-443e-a6ec-5f879f43246a.png)
+
+

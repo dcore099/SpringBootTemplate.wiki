@@ -3,15 +3,21 @@ First we need to remove the logback-classic artifact which is inherited from the
 
 ![imagen](https://user-images.githubusercontent.com/26608712/202832666-a40f3488-8abe-4c85-a550-9f14c7e3c3c7.png)
 
-Next will be the embeded Tomcat from Spring boot
 
-![imagen](https://user-images.githubusercontent.com/26608712/202832752-41ffdeee-3dcd-4c6e-94a3-cf45c3fb2e52.png)
+We can also manually add it into the pom.xml
 
-We can also add them manually into the pom.xml
+![imagen](https://user-images.githubusercontent.com/26608712/202916690-b62fa8c2-8c7b-4f82-8b55-ca6ff4f268b7.png)
 
-![imagen](https://user-images.githubusercontent.com/26608712/202832801-c3dfcccb-1f6b-418f-a662-82c661c259b0.png)
 
-Build the project
+***
+
+
+Next we'll make sure the embeded Tomcat from Spring boot is declared as provided
+
+![imagen](https://user-images.githubusercontent.com/26608712/202916730-6d7c61f5-85d1-4666-bdcc-c207c2573f9b.png)
+
+
+Now to build the project
 
 `$mvn clean package`
 

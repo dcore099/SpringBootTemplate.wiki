@@ -48,3 +48,8 @@ In case we get a forbidden error when accesing the application, make sure the "S
 
 ![imagen](https://user-images.githubusercontent.com/26608712/202916848-7ad75c93-540b-43cc-a9e7-09e788094e84.png)
 
+
+If there's a problem when redirecting, add the following value into the application.properties file
+
+![image](https://user-images.githubusercontent.com/26608712/225690028-6dca4e42-97de-4b36-abb9-cf2066b6be41.png)
+
